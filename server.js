@@ -55,7 +55,7 @@ const server = http.createServer((req, res) => {
 
     return;
   }
-
+  // Added PUT and DELETE functionality
   // PUT update movie
   if (req.method === "PUT" && req.url.startsWith("/movies/")) {
     const id = parseInt(req.url.split("/")[2]);
